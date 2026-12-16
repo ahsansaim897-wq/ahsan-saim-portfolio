@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ahsan Saim — Senior Graphic Designer &amp; Team Lead</title>
+<meta name="description" content="Portfolio of Ahsan Saim, Senior Graphic Designer & Team Lead and Graphic Design Instructor at Enablers, Lahore. 10+ years of experience, 300+ students trained.">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#111318;--bg:#F6F7F9;--ac:#FF5A3C;--ac2:#FFE3DB;--mute:#5F6573;--line:#E2E5EB;--r:20px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;overflow-x:hidden}
+h1,h2,h3{font-family:'Sora',sans-serif;line-height:1.1;letter-spacing:-.025em}
+a{color:inherit;text-decoration:none}
+.w{max-width:1140px;margin:0 auto;padding:0 24px}
+section{padding:90px 0}
+.btn{display:inline-block;padding:14px 28px;border-radius:999px;font-weight:700;font-size:.93rem;background:var(--ac);color:#fff;position:relative;overflow:hidden;transition:transform .2s,box-shadow .3s}
+.btn.dark{background:var(--ink)}
+.btn.alt{background:transparent;color:var(--ink);border:2px solid var(--ink)}
+.btn:hover{box-shadow:0 10px 26px rgba(255,90,60,.4)}
+.btn::after{content:"";position:absolute;top:0;left:-80%;width:50%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.5),transparent);transform:skewX(-20deg)}
+.btn:hover::after{left:140%;transition:left .7s}
+.tag{display:inline-block;background:var(--ac2);color:var(--ac);font-weight:700;font-size:.78rem;padding:6px 14px;border-radius:999px;margin-bottom:16px}
+.head{max-width:640px;margin-bottom:46px}
+.head h2{font-size:2.4rem;margin-bottom:12px}
+.head p{color:var(--mute)}
+
+/* nav */
+nav{position:sticky;top:0;background:rgba(246,247,249,.9);backdrop-filter:blur(10px);z-index:50;border-bottom:1px solid var(--line)}
+nav .w{display:flex;justify-content:space-between;align-items:center;height:70px}
+.logo{font-family:'Sora';font-weight:800;font-size:1.25rem}.logo b{color:var(--ac)}
+.links{display:flex;gap:28px;font-size:.9rem;font-weight:500}
+.links a{position:relative}
+.links a::after{content:"";position:absolute;left:0;bottom:-4px;height:2px;width:0;background:var(--ac);transition:width .3s}
+.links a:hover::after{width:100%}
+@media(max-width:820px){.links{display:none}}
+
+/* hero */
+.hero{padding:70px 0 0;position:relative;overflow:hidden}
+.hero .w{display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:end;position:relative;z-index:2}
+.hero h1{font-size:3.6rem;margin-bottom:22px}
+.hero h1 .ln{display:block;overflow:hidden;padding-bottom:4px}
+.hero h1 .ln i{display:block;font-style:normal;transform:translateY(110%);animation:up .9s cubic-bezier(.2,.7,.2,1) forwards}
+.hero h1 .ln:nth-child(2) i{animation-delay:.15s}.hero h1 .ln:nth-child(3) i{animation-delay:.3s}
+.hero h1 em{font-style:normal;color:var(--ac)}
+@keyframes up{to{transform:none}}
+.hero .tag,.hero .lead,.hero .cta{opacity:0;animation:in .8s .5s forwards}
+.hero .lead{animation-delay:.65s;font-size:1.1rem;color:var(--mute);max-width:520px;margin-bottom:28px}
+.hero .cta{animation-delay:.8s;display:flex;gap:12px;flex-wrap:wrap;margin-bottom:56px}
+@keyframes in{from{transform:translateY(20px)}to{opacity:1;transform:none}}
+.photo{height:420px;border-radius:var(--r) var(--r) 0 0;background:linear-gradient(160deg,var(--ac),#FF9A6B);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;text-align:center;padding:20px;animation:pop 1s .4s both cubic-bezier(.2,.9,.3,1.3)}
+@keyframes pop{from{transform:translateY(120px);opacity:0}}
+.blob{position:absolute;border-radius:50%;opacity:.5;animation:float 7s ease-in-out infinite;pointer-events:none}
+.b1{width:110px;height:110px;background:var(--ac2);top:60px;right:40%}
+.b2{width:60px;height:60px;background:var(--ac);top:330px;left:50%;animation-delay:-3s;opacity:.35}
+.b3{width:220px;height:220px;border:3px dashed var(--ac);top:-60px;right:-60px;animation:spin 28s linear infinite;opacity:.4}
+@keyframes float{50%{transform:translateY(-24px) rotate(12deg)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media(max-width:820px){.hero .w{grid-template-columns:1fr}.hero h1{font-size:2.5rem}.photo{height:280px}}
+
+.stats{background:var(--ink);color:#fff}
+.stats .w{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding-top:32px;padding-bottom:32px}
+.stat b{font-family:'Sora';font-size:2.1rem;color:var(--ac);display:block}
+.stat span{font-size:.85rem;opacity:.7}
+@media(max-width:700px){.stats .w{grid-template-columns:1fr 1fr}}
+
+.marquee{background:var(--ac);color:#fff;overflow:hidden;white-space:nowrap;padding:16px 0}
+.marquee div{display:inline-block;animation:mq 24s linear infinite;font-family:'Sora';font-weight:700}
+.marquee span{margin:0 26px}.marquee span::after{content:"✦";margin-left:52px;opacity:.7}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* about */
+.about .w{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:start}
+.about h2{font-size:2.4rem;margin-bottom:18px}
+.about p{color:var(--mute);margin-bottom:14px}
+.facts{display:grid;gap:14px}
+.fact{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:22px 24px}
+.fact small{color:var(--ac);font-weight:700;font-size:.78rem}
+.fact p{margin:4px 0 0;color:var(--ink);font-weight:500}
+@media(max-width:820px){.about .w{grid-template-columns:1fr}}
+
+/* skills */
+.skills{background:#fff}
+.tiles{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-bottom:34px}
+.tile{border:1px solid var(--line);border-radius:var(--r);padding:26px 14px;text-align:center;background:var(--bg)}
+.tile .ic{width:54px;height:54px;border-radius:14px;background:var(--ink);color:var(--ac);font-family:'Sora';font-weight:800;display:flex;align-items:center;justify-content:center;margin:0 auto 12px;font-size:1.05rem}
+.tile b{font-size:.9rem}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chips span{border:1.5px solid var(--ink);border-radius:999px;padding:9px 18px;font-weight:700;font-size:.85rem;transition:.25s}
+.chips span:hover{background:var(--ink);color:#fff}
+@media(max-width:820px){.tiles{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:520px){.tiles{grid-template-columns:1fr 1fr}}
+
+/* projects */
+.pgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.proj{background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:block;transition:transform .25s,box-shadow .3s;transform-style:preserve-3d;will-change:transform}
+.proj:hover{box-shadow:0 24px 50px rgba(17,19,24,.16)}
+.proj .img{aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,.9);font-weight:700;font-size:.9rem;overflow:hidden}.proj .img img{width:100%;height:100%;object-fit:cover;display:block}
+.proj:nth-child(1) .img{background:linear-gradient(135deg,#FF5A3C,#FF9A6B)}
+.proj:nth-child(2) .img{background:linear-gradient(135deg,#111318,#3A3F4D)}
+.proj:nth-child(3) .img{background:linear-gradient(135deg,#FF9A6B,#FFD0BD)}
+.proj:nth-child(4) .img{background:linear-gradient(135deg,#3A3F4D,#111318)}
+.proj:nth-child(5) .img{background:linear-gradient(135deg,#FF7A52,#FF5A3C)}
+.proj:nth-child(6) .img{background:linear-gradient(135deg,#6B7280,#2A2E38)}
+.proj .info{padding:20px 22px}
+.proj small{color:var(--ac);font-weight:700;font-size:.76rem}
+.proj h3{font-size:1.1rem;margin:4px 0 4px}
+.proj p{font-size:.86rem;color:var(--mute)}
+.more{margin-top:34px;text-align:center}
+@media(max-width:900px){.pgrid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.pgrid{grid-template-columns:1fr}}
+
+/* timeline */
+.exp{background:var(--ink);color:#fff}
+.exp .head p{color:rgba(255,255,255,.65)}
+.exp h2{color:#fff}
+.timeline{border-left:2px solid rgba(255,255,255,.2);margin-left:8px}
+.tl{position:relative;padding:0 0 38px 34px}
+.tl::before{content:"";position:absolute;left:-9px;top:6px;width:16px;height:16px;border-radius:50%;background:var(--ac);box-shadow:0 0 0 6px rgba(255,90,60,.25)}
+.tl small{color:var(--ac);font-weight:700}
+.tl h3{color:#fff;font-size:1.3rem;margin:4px 0}
+.tl p{color:rgba(255,255,255,.65);max-width:600px;font-size:.95rem}
+
+/* contact */
+.contact .box{background:var(--ac);border-radius:28px;padding:64px 48px;color:#fff;text-align:center;position:relative;overflow:hidden}
+.contact h2{font-size:2.9rem;margin-bottom:14px}
+.contact p{opacity:.9;max-width:520px;margin:0 auto 30px}
+.links2{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.links2 .btn{background:#fff;color:var(--ink)}
+.links2 .btn.dark{background:var(--ink);color:#fff}
+.mail{margin-top:26px;font-weight:700;font-size:1.05rem}
+@media(max-width:600px){.contact .box{padding:44px 24px}.contact h2{font-size:2rem}}
+footer{padding:30px 0;font-size:.82rem;color:var(--mute)}
+footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+
+/* scroll + cursor */
+.progress{position:fixed;top:0;left:0;height:4px;width:0;background:var(--ac);z-index:100}
+.rv{opacity:0;transform:translateY(40px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+.goo{position:fixed;inset:0;pointer-events:none;z-index:997;filter:url(#goo);display:none;opacity:.85}
+.goo i{position:absolute;top:0;left:0;width:27px;height:27px;margin:-13.5px 0 0 -13.5px;border-radius:50%;background:var(--ac2);will-change:transform}
+.cur-dot{position:fixed;top:0;left:0;width:8px;height:8px;margin:-4px 0 0 -4px;border-radius:50%;background:var(--ac);pointer-events:none;z-index:1000;display:none}
+.cur-core{position:fixed;top:0;left:0;width:42px;height:42px;margin:-21px 0 0 -21px;border-radius:50%;border:2px solid var(--ac);background:rgba(255,90,60,.08);pointer-events:none;z-index:999;display:none;align-items:center;justify-content:center;transition:width .4s cubic-bezier(.2,.8,.2,1),height .4s cubic-bezier(.2,.8,.2,1),margin .4s cubic-bezier(.2,.8,.2,1),background .35s,border-color .35s}
+.cur-lab{font:800 0px 'Sora',sans-serif;color:#fff;letter-spacing:.04em;opacity:0;transition:opacity .2s,font-size .2s;white-space:nowrap}
+body.hov .cur-core{width:54px;height:54px;margin:-27px 0 0 -27px;background:rgba(255,90,60,.12)}
+body.hov .cur-lab{font-size:0;opacity:0}
+body.hov .cur-dot{opacity:1}
+body.dn .cur-core{width:32px;height:32px;margin:-16px 0 0 -16px}
+.ripple{position:fixed;width:27px;height:27px;margin:-13.5px 0 0 -13.5px;border-radius:50%;border:2px solid var(--ac);pointer-events:none;z-index:998;animation:rp .6s forwards}
+@keyframes rp{to{transform:scale(5);opacity:0}}
+@media(hover:hover) and (pointer:fine){body.fx,body.fx *{cursor:none!important}body.fx .cur-core{display:flex}body.fx .cur-dot{display:block}body.fx .goo{display:block}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv,.hero .tag,.hero .lead,.hero .cta{opacity:1;transform:none}.hero h1 .ln i{transform:none}}
+</style>
+</head>
+<body>
+<div class="progress"></div>
+<svg width="0" height="0" style="position:absolute"><defs><filter id="goo"><feGaussianBlur in="SourceGraphic" stdDeviation="6" result="b"/><feColorMatrix in="b" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 20 -9"/></filter></defs></svg>
+<div class="goo"></div><div class="cur-dot"></div><div class="cur-core"><span class="cur-lab"></span></div>
+
+<nav><div class="w">
+  <a href="#" class="logo">Ahsan Saim<b>.</b></a>
+  <div class="links"><a href="#about">About</a><a href="#skills">Skills</a><a href="#work">Work</a><a href="#experience">Experience</a></div>
+  <a href="#contact" class="btn dark" data-cursor="Hire">Hire Me</a>
+</div></nav>
+
+<header class="hero">
+  <span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span>
+  <div class="w">
+    <div>
+      <span class="tag">Senior Graphic Designer &amp; Team Lead · 10+ Years</span>
+      <h1><span class="ln"><i>Designing interfaces</i></span><span class="ln"><i>people enjoy using</i></span><span class="ln"><i>&amp; <em>brands</em> they remember.</i></span></h1>
+      <p class="lead">I’m Ahsan, Senior Graphic Designer &amp; Team Lead and Graphic Design Instructor at Enablers, Lahore. I turn ideas into strong visual identities and clear campaign design, lead designers to deliver them, and have trained 300+ design students.</p>
+      <div class="cta"><a href="#work" class="btn" data-cursor="View">View My Work</a><a href="https://wa.me/923014055305?text=Assalamualaikum%20Ahsan%2C%20I%20saw%20your%20portfolio" target="_blank" rel="noopener" class="btn alt" data-cursor="Chat">Chat on WhatsApp</a></div>
+    </div>
+    <div class="photo"><div style="font-family:'Sora',sans-serif;font-size:5.5rem;font-weight:800;letter-spacing:-.04em;line-height:1">AS<span style="color:#111318">.</span></div></div>
+  </div>
+</header>
+
+<div class="stats"><div class="w">
+  <div class="stat"><b>10+</b><span>Years of experience</span></div>
+  <div class="stat"><b>300+</b><span>Students trained</span></div>
+  <div class="stat"><b>24</b><span>Behance projects</span></div>
+  <div class="stat"><b>Team Lead</b><span>at Enablers, Lahore</span></div>
+</div></div>
+
+<div class="marquee"><div>
+  <span>UI/UX Design</span><span>Branding</span><span>Graphic Design</span><span>Prototyping</span><span>Visual Identity</span><span>Team Leadership</span>
+  <span>UI/UX Design</span><span>Branding</span><span>Graphic Design</span><span>Prototyping</span><span>Visual Identity</span><span>Team Leadership</span>
+</div></div>
+
+<section class="about" id="about"><div class="w">
+  <div>
+    <span class="tag">About Me</span>
+    <h2>Design that looks good and works well.</h2>
+    <p>I’m a Senior Graphic Designer with experience since 2015 across branding, print design, marketing material and design training. My work sits where visual design meets clarity: strong hierarchy, typography that reads instantly, and branding that stays consistent across every touchpoint. I also work in Arabic typography and RTL layouts.</p>
+    <p>At Enablers, Lahore, I work as Senior Graphic Designer &amp; Team Lead and as a Graphic Design Instructor — guiding designers, reviewing work, teaching students, and making sure projects ship on time and on brand. In total I have trained and mentored 300+ graphic design students.</p>
+  </div>
+  <div class="facts">
+    <div class="fact"><small>ROLE</small><p>Senior Graphic Designer &amp; Team Lead</p></div>
+    <div class="fact"><small>CURRENT EXPERIENCE</small><p>Enablers, Lahore — Team Lead &amp; Graphic Design Instructor</p></div>
+    <div class="fact"><small>TOOLS</small><p>Photoshop, Illustrator, Figma, Adobe XD, CorelDRAW</p></div>
+  </div>
+</div></section>
+
+<section class="skills" id="skills"><div class="w">
+  <div class="head"><span class="tag">Skills</span><h2>Tools I design with</h2><p>A toolkit built over ten years, from print and branding to modern product design.</p></div>
+  <div class="tiles">
+    <div class="tile"><div class="ic">Ps</div><b>Photoshop</b></div>
+    <div class="tile"><div class="ic">Ai</div><b>Illustrator</b></div>
+    <div class="tile"><div class="ic">Fg</div><b>Figma</b></div>
+    <div class="tile"><div class="ic">Xd</div><b>Adobe XD</b></div>
+    <div class="tile"><div class="ic">Cd</div><b>CorelDRAW</b></div>
+  </div>
+  <div class="chips"><span>UI Design</span><span>UX Design</span><span>Wireframing</span><span>Prototyping</span><span>Logo &amp; Branding</span><span>Social Media Design</span><span>Print Design</span><span>Team Leadership</span><span>Design Mentoring</span><span>Arabic Typography &amp; RTL</span></div>
+</div></section>
+
+<section id="work"><div class="w">
+  <div class="head"><span class="tag">Selected Work</span><h2>Projects I’m proud of</h2><p>A few highlights. More case studies are on my Behance profile.</p></div>
+  <div class="pgrid">
+    <a class="proj" href="https://www.behance.net/gallery/238355999/Logo-Variations" target="_blank" rel="noopener"><div class="img"><img src="https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/820659238355999.69133f202f8e1.jpg" alt="eCAP project by Ahsan Saim" loading="lazy"></div><div class="info"><small>BRANDING / VISUAL IDENTITY</small><h3>eCAP Logo Identity</h3><p>Logo lockup variations for the eCommerce Association of Pakistan — a cart cue integrated into the letter “e”, in a consistent navy and green palette.</p></div></a>
+    <a class="proj" href="https://www.behance.net/gallery/259341563/Travel-Agency-Logo-Variations" target="_blank" rel="noopener"><div class="img"><img src="https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/4d6ee9259341563.6b0fbb9c7a6ae.png" alt="SFA Travels project by Ahsan Saim" loading="lazy"></div><div class="info"><small>LOGO DESIGN</small><h3>Travel Agency Logo Variations</h3><p>Light and dark logo variations for SFA Travels, built for clear use across print and digital.</p></div></a>
+    <a class="proj" href="https://www.behance.net/gallery/256341413/Thumbnails" target="_blank" rel="noopener"><div class="img"><img src="https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/ae8633256341413.6aba1625d44f9.png" alt="YouTube thumbnail designs by Ahsan Saim" loading="lazy"></div><div class="info"><small>YOUTUBE THUMBNAILS</small><h3>Thumbnail Designs</h3><p>Bold, readable thumbnail designs built to earn the click at small sizes.</p></div></a>
+    <a class="proj" href="https://www.behance.net/gallery/168571587/Gym-Brochure-Design" target="_blank" rel="noopener"><div class="img"><img src="https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/5034f0168571587.643d49ca80f66.jpg" alt="Brochure project by Ahsan Saim" loading="lazy"></div><div class="info"><small>PRINT DESIGN</small><h3>Gym Brochure Design</h3><p>Print-ready brochure design with clear hierarchy and strong promotional layout.</p></div></a>
+    <a class="proj" href="https://www.behance.net/gallery/168568687/Product-Packaging-Design" target="_blank" rel="noopener"><div class="img"><img src="https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/440198168568687.643d4028e45b2.jpg" alt="Packaging project by Ahsan Saim" loading="lazy"></div><div class="info"><small>PACKAGING</small><h3>Product Packaging Design</h3><p>Packaging artwork designed for shelf clarity, correct colour and print-ready output.</p></div></a>
+    <a class="proj" href="https://www.behance.net/gallery/168579183/Eid-Post-Designs-(Posters)" target="_blank" rel="noopener"><div class="img">Eid Posters</div><div class="info"><small>SOCIAL / POSTERS</small><h3>Eid Post Designs</h3><p>Festive poster designs with balanced typography and celebratory visual treatment.</p></div></a>
+  </div>
+  <div class="more"><a href="https://www.behance.net/ahsan-saim" target="_blank" rel="noopener" class="btn dark" data-cursor="Behance">See Full Portfolio on Behance</a></div>
+</div></section>
+
+<section class="exp" id="experience"><div class="w">
+  <div class="head"><span class="tag">Experience</span><h2>Where I’ve worked</h2><p>Design experience since 2015 — leading a team and teaching the next generation of designers.</p></div>
+  <div class="timeline">
+    <div class="tl"><small>2022 – PRESENT</small><h3>Senior Graphic Designer &amp; Team Lead, Enablers, Lahore</h3><p>Lead design projects and guide the design team, review and finalise work for print and digital, and maintain a consistent visual identity across campaigns.</p></div>
+    <div class="tl"><small>PRESENT</small><h3>Graphic Design Instructor, Enablers, Lahore</h3><p>Teach and mentor students in graphic design principles, tools and practical, portfolio-ready design work.</p></div>
+    <div class="tl"><small>2023 – 2024</small><h3>Graphic Design Instructor, NAVTTC</h3><p>Taught and mentored students in graphic design principles and practical design tools, and contributed to curriculum improvement.</p></div>
+    <div class="tl"><small>2020 – 2022</small><h3>Senior Graphic Designer, Agrica Chemicals</h3><p>Designed marketing and promotional graphics and prepared print-ready artwork with final output quality checks.</p></div>
+    <div class="tl"><small>2018 – 2020</small><h3>Graphic Design Instructor, Mentor Vision Institute</h3><p>Taught graphic design principles and practical skills, supporting curriculum development and student mentoring.</p></div>
+    <div class="tl"><small>2015 – 2018</small><h3>Graphic Designer, Ravi Graphics</h3><p>Designed print material and prepared print-ready files, checking colour accuracy, resolution and file formats before printing.</p></div>
+  </div>
+</div></section>
+
+<section class="contact" id="contact"><div class="w"><div class="box">
+  <h2>Let’s work together.</h2>
+  <p>Have a project, a team to build or just want to say hello? I’d love to hear from you.</p>
+  <div class="links2">
+    <a href="https://wa.me/923014055305?text=Assalamualaikum%20Ahsan%2C%20I%20saw%20your%20portfolio" target="_blank" rel="noopener" class="btn" data-cursor="Chat">WhatsApp</a>
+    <a href="https://www.linkedin.com/in/ahsansaim/" class="btn" target="_blank" rel="noopener" data-cursor="Connect">LinkedIn</a>
+    <a href="https://www.behance.net/ahsan-saim" class="btn" target="_blank" rel="noopener" data-cursor="View">Behance</a>
+  </div>
+  <div class="mail"><a href="mailto:ahsansaim897@gmail.com" data-cursor="Email">ahsansaim897@gmail.com</a></div>
+</div></div></section>
+
+<footer><div class="w"><span>© 2026 Ahsan Saim. All rights reserved.</span><span>+92 301 4055305</span></div></footer>
+
+<script>
+(function(){
+const fine=matchMedia('(hover:hover) and (pointer:fine)').matches,reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const core=document.querySelector('.cur-core'),lab=document.querySelector('.cur-lab'),dot=document.querySelector('.cur-dot'),goo=document.querySelector('.goo');const GN=20,gpts=[];for(let i=0;i<GN;i++){const d=document.createElement('i');goo.appendChild(d);gpts.push({x:innerWidth/2,y:innerHeight/2,el:d})}
+let mx=innerWidth/2,my=innerHeight/2,rx=mx,ry=my;
+if(fine&&!reduce){
+  document.body.classList.add('fx');
+  addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY});
+  (function loop(){
+    rx+=(mx-rx)*.16;ry+=(my-ry)*.16;
+    core.style.transform='translate('+rx+'px,'+ry+'px)';
+    dot.style.transform='translate('+mx+'px,'+my+'px)';
+    let px=mx,py=my;
+    gpts.forEach((pt,i)=>{pt.x+=(px-pt.x)*.26;pt.y+=(py-pt.y)*.26;
+      const sc=1-i/(GN+2);
+      pt.el.style.transform='translate('+pt.x+'px,'+pt.y+'px) scale('+sc+')';
+      px=pt.x;py=pt.y});
+    requestAnimationFrame(loop)})();
+  document.querySelectorAll('a,button,.tile,.chips span,.fact').forEach(el=>{
+    el.addEventListener('mouseenter',()=>{lab.textContent=el.dataset.cursor||(el.matches('.proj')?'Open':el.matches('a')?'Click':'');document.body.classList.toggle('hov',!!lab.textContent)});
+    el.addEventListener('mouseleave',()=>document.body.classList.remove('hov'));
+  });
+  addEventListener('mousedown',e=>{document.body.classList.add('dn');const r=document.createElement('div');r.className='ripple';r.style.left=e.clientX+'px';r.style.top=e.clientY+'px';document.body.appendChild(r);setTimeout(()=>r.remove(),600)});
+  addEventListener('mouseup',()=>document.body.classList.remove('dn'));
+  document.querySelectorAll('.proj,.fact,.tile').forEach(el=>{
+    el.addEventListener('mousemove',e=>{const b=el.getBoundingClientRect(),x=(e.clientX-b.left)/b.width-.5,y=(e.clientY-b.top)/b.height-.5;el.style.transform='perspective(700px) rotateY('+x*9+'deg) rotateX('+(-y*9)+'deg) translateY(-4px)'});
+    el.addEventListener('mouseleave',()=>el.style.transform='');
+  });
+  document.querySelectorAll('.btn').forEach(b=>{
+    b.addEventListener('mousemove',e=>{const r=b.getBoundingClientRect();b.style.transform='translate('+(e.clientX-r.left-r.width/2)*.25+'px,'+(e.clientY-r.top-r.height/2)*.35+'px)'});
+    b.addEventListener('mouseleave',()=>b.style.transform='');
+  });
+}
+const bar=document.querySelector('.progress');
+addEventListener('scroll',()=>{bar.style.width=(scrollY/(document.documentElement.scrollHeight-innerHeight)*100)+'%'},{passive:true});
+const targets=document.querySelectorAll('.head,.about .w>*,.fact,.tile,.chips,.proj,.more,.tl,.contact .box,.stat');
+targets.forEach((el,i)=>{el.classList.add('rv');el.style.transitionDelay=(i%4)*90+'ms'});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);countUp(e.target)}}),{threshold:.15});
+targets.forEach(t=>io.observe(t));
+function countUp(el){
+  const b=el.querySelector&&el.querySelector('b');if(!b||b.dataset.done)return;
+  const m=b.textContent.match(/^(\d+)(.*)$/);if(!m)return;b.dataset.done=1;
+  const end=+m[1],suf=m[2],t0=performance.now();
+  (function f(t){const p=Math.min((t-t0)/1400,1);b.textContent=Math.round(end*(1-Math.pow(1-p,3)))+suf;if(p<1)requestAnimationFrame(f)})(t0);
+}
+})();
+</script>
+</body>
+</html>
