@@ -385,5 +385,12 @@ if(wa&&!wa.querySelector('.wa-logo')){var l=document.createElement('img');l.clas
 .tl{background:transparent;border:1px solid transparent;box-shadow:none}
 .tl:hover{background:rgba(255,255,255,.075);border-color:rgba(255,122,82,.65);box-shadow:0 26px 54px -18px rgba(255,90,60,.45),0 0 0 1px rgba(255,122,82,.25),0 18px 40px rgba(0,0,0,.35)}
 </style>
+<style>
+.photo-wrap{transform:none!important}
+.photo{height:548px!important;margin-bottom:0!important;transform:none!important}
+.photo-wrap::before{top:66px;width:446px;height:446px}
+@media(max-width:900px){.photo{height:500px!important;margin-bottom:0!important}}
+@media(max-width:640px){.photo{height:466px!important;margin-bottom:0!important}.photo-wrap::before{width:364px;height:364px;top:74px}}
+</style>
 </body>
 </html>
