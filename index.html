@@ -344,5 +344,18 @@ if(wa&&!wa.querySelector('.wa-logo')){var l=document.createElement('img');l.clas
 <script>
 (function(){var wa=document.querySelector('.hero .cta a[href*="wa.me"]');if(wa&&!wa.querySelector('.wa-logo')){wa.classList.add('btn-wa');var l=document.createElement('img');l.className='wa-logo';l.src='https://cdn.simpleicons.org/whatsapp/25D366';l.alt='WhatsApp';wa.insertBefore(l,wa.firstChild);}})();
 </script>
+<style>
+.timeline{margin-left:10px}
+.tl{padding:0 0 46px 42px!important}
+.tl::before{top:8px!important;width:18px!important;height:18px!important;left:-10px!important;background:var(--ac);border:3px solid #1b1e26;box-shadow:0 0 0 3px rgba(255,90,60,.35)}
+.tl small{display:inline-block;background:rgba(255,90,60,.16);color:#FF8A66!important;border:1px solid rgba(255,90,60,.5);padding:4px 15px;border-radius:999px;font-weight:800;letter-spacing:.09em;font-size:.72rem;text-transform:uppercase;margin-bottom:13px}
+.tl h3{font-size:1.5rem!important;font-weight:800;line-height:1.22;margin:0 0 5px!important;color:#fff}
+.tl .co{display:block;color:#FF7A52;font-family:'Sora',sans-serif;font-weight:700;font-size:1.02rem;letter-spacing:.01em;margin-bottom:11px}
+.tl p{color:rgba(255,255,255,.68);max-width:620px;line-height:1.65}
+@media(max-width:640px){.tl{padding:0 0 38px 30px!important}.tl h3{font-size:1.28rem!important}}
+</style>
+<script>
+(function(){document.querySelectorAll('.tl h3').forEach(function(h){var t=h.textContent.trim();var i=t.indexOf(',');if(i<0)return;var post=t.slice(0,i).trim();var co=t.slice(i+1).trim();h.textContent='';h.appendChild(document.createTextNode(post));var s=document.createElement('span');s.className='co';s.textContent=co;h.appendChild(s);});})();
+</script>
 </body>
 </html>
