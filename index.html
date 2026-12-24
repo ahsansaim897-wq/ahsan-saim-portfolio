@@ -357,5 +357,12 @@ if(wa&&!wa.querySelector('.wa-logo')){var l=document.createElement('img');l.clas
 <script>
 (function(){document.querySelectorAll('.tl h3').forEach(function(h){var t=h.textContent.trim();var i=t.indexOf(',');if(i<0)return;var post=t.slice(0,i).trim();var co=t.slice(i+1).trim();h.textContent='';h.appendChild(document.createTextNode(post));var s=document.createElement('span');s.className='co';s.textContent=co;h.appendChild(s);});})();
 </script>
+<style>
+.tl{background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.10);border-radius:20px;padding:26px 28px 26px 32px!important;margin:0 0 26px 26px;transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s,border-color .35s,background .35s;will-change:transform}
+.tl::before{left:-36px!important;top:34px!important;transition:box-shadow .35s,transform .35s}
+.tl:hover{transform:translateY(-7px) scale(1.02);background:rgba(255,255,255,.075);border-color:rgba(255,122,82,.65);box-shadow:0 26px 54px -18px rgba(255,90,60,.45),0 0 0 1px rgba(255,122,82,.25),0 18px 40px rgba(0,0,0,.35)}
+.tl:hover::before{transform:scale(1.25);box-shadow:0 0 0 6px rgba(255,90,60,.28),0 0 22px rgba(255,90,60,.85)}
+@media(max-width:640px){.tl{margin-left:18px;padding:22px 20px!important}.tl::before{left:-28px!important}}
+</style>
 </body>
 </html>
